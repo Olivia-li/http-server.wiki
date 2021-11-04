@@ -1,4 +1,3 @@
-# Assignment 1 Post-Mortem
 ## Goals Achieved
 * Decided on tech stack and toolchain
 * Met with stakeholder to clear up initial requirements
