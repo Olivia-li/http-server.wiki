@@ -14,7 +14,7 @@ We'll only be building functionality for the GET request.
   * headers (hash)
   * HTTP Version (string)
 
-##Member Contributions
+## Member Contributions
 
 Maggie Zhu
 * Defined errors and added error checking for httpGet
