@@ -17,7 +17,12 @@ We'll only be building functionality for the GET request.
 ##Member Contributions
 
 Maggie Zhu
-* Add errors and error checking for httpGet, write unit tests for httpGet, update package.json and main README.md, help with GET response implementation, test/troubleshoot current implementations, take meeting notes on Notion, add A2 documentation to Notion
+* Defined errors and added error checking for httpGet
+* Wrote test suite for HttpServerController
+* Helped with testing/troubleshooting GET response implementation
+* Updated package.json and main README.md
+* Took meeting notes and posted them to Notion page
+* Added A2 documentation to Notion page
 
 Olivia Li
 * Created URL parsing logic to turn URL parameters into a hash
