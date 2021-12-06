@@ -1,0 +1,12 @@
+After looking at the feedback that we received from our professors and TA’s we realized that we had to be a lot more detail oriented with our post mortems. We also needed to have a more thorough understanding of the goals we wanted to achieve for each assignment. Our final version of the postmortem, and the deliverables document need to be in full sentences and not just bullet points. We’ll first begin discussing the goals that we did achieve in A2.
+## Goals Achieved
+This time we met with our client more frequently to discuss expectations. Our stakeholder, Greg, helped us realize that the most important aspect of an HTTP server was the GET request and so we focused on that. Once that was finished, we also worked on handling client side and server side error states. At this stage, it was more of a skeleton of when an error should be thrown and could be extended once we were ready to fully implement it. We also worked more on building out a comprehensive automated test suite using the Mocha testing framework. This gave us confidence in our code working with multiple people making changes on the code base.
+## Goals Missed
+We initially struggled with defining the scope of an HTTP GET request for a few days. We had to have a couple of meetings with our client to figure this out. We decided to simplify our goal and start with returning a requested string after receiving feedback from our client. This goal was achieved in time, however we had a personal goal of having a more robust server that can properly respond with HTTP errors. Most notably, we wanted the server to respond to 404 errors. This was not a goal explicitly set by the stake holder, however we felt informing the user that an error had occurred was an essential part of any piece of software. Progress in this area was made such that it could be completed in the next assignment.
+## Adjustments to Assignment 2 Goals 
+We should have a better understanding of what we need to do earlier on in the assignment. We shouldn’t work on these last minute in case bugs that we don’t anticipate show up. 
+
+We also didn’t clarify with our stakeholder early in the process what concretely they had expected. In A2, we assumed we needed to implement GET, POST, PUT and DELETE. After talking with our stakeholder, it turns out we only needed GET functioning on a basic level.
+
+For A3, we will be sure to clarify scope and expectations when meeting with our stakeholder before beginning any other work. We will also finish the error handling for our final product.
+
